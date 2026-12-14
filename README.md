@@ -1,2 +1,3 @@
 # vinit.demo
-this is my first project
+this is my first Git Repository.
+Auther -Vinit Kumar
